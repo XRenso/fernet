@@ -15,9 +15,9 @@
     <img src="https://img.shields.io/website?url=https%3A%2F%2Fmiminet.ru%2F" /></a>
 </p>
 
-# Miminet
+# Fernet
 
-**Miminet** — эмулятор компьютерных сетей на базе ОС Linux, предназначенный для образовательных целей.
+**Fernet** — эмулятор компьютерных сетей на базе ОС Linux, предназначенный для образовательных целей.
 
 ---
 
@@ -138,7 +138,7 @@ export provider=vbox/vmware
 ### <a name="backend-test"></a> Backend
 1. Установка необходимых пакетов:
 ```bash
-pyhton -m venv .venv
+python -m venv .venv
 source .venv/bin/activate
 pip install -r back/requirements.txt
 ```
